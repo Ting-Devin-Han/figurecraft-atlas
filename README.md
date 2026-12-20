@@ -13,7 +13,7 @@
 ## 01 · 欧洲城市健康设计
 
 **文章**：Building a Healthy Urban Design Index (HUDI): how to promote health and sustainability in European cities  
-**期刊**：The Lancet Planetary Health，2025 · **[JCR Q1 / Environmental Sciences；Public, Environmental & Occupational Health · IF 21.6（2024）](https://topj.lib.whu.edu.cn/show.asp?cat=esi&id=8302)** · [中科院医学一区、TOP（武大图书馆收录口径）](https://apps.lib.whu.edu.cn/topj/search.asp?cat=zk1&ordertype=asc&page=11&q=&xk=53)  
+**期刊**：The Lancet Planetary Health，2025 · **[JCR Q1 / Environmental Sciences；Public, Environmental & Occupational Health · IF 21.6（2024）](https://topj.lib.whu.edu.cn/show.asp?cat=esi&id=8302)** · [中科院医学一区、TOP](https://apps.lib.whu.edu.cn/topj/search.asp?cat=zk1&ordertype=asc&page=11&q=&xk=53)  
 **原图**：[Fig. 4](https://ars.els-cdn.com/content/image/1-s2.0-S2542519625001093-gr4_lrg.jpg) · [论文 DOI](https://doi.org/10.1016/S2542-5196(25)00109-3)
 
 ![HUDI Figure 4：城市尺度分级符号地图](hudi-fig4.jpg)
