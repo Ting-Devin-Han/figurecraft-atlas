@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" role="img">
+<rect width="1040" height="560" rx="24" fill="#f6f8fb"/>
+<g font-family="Arial,sans-serif" fill="#182b45">
+<text x="55" y="65" font-size="33" font-weight="700">Who contributed what?</text>
+<text x="57" y="97" font-size="16" fill="#465973">A bubble matrix exposes sample coverage and missing combinations</text>
+<rect x="58" y="122" width="919" height="339" rx="14" fill="white" stroke="#dbe4ef"/>
+<text x="282" y="162" font-size="17" text-anchor="middle">Sample 1</text>
+<text x="396" y="162" font-size="17" text-anchor="middle">Sample 2</text>
+<text x="510" y="162" font-size="17" text-anchor="middle">Sample 3</text>
+<text x="624" y="162" font-size="17" text-anchor="middle">Sample 4</text>
+<text x="738" y="162" font-size="17" text-anchor="middle">Sample 5</text>
+<text x="852" y="162" font-size="17" text-anchor="middle">Sample 6</text>
+<text x="83" y="210" font-size="18">Group A</text><path d="M220 202H944" stroke="#edf1f6"/>
+<circle cx="282" cy="202" r="15.7" fill="#1f8190" opacity=".86"/>
+<circle cx="396" cy="202" r="5.0" fill="#1f8190" opacity=".86"/>
+<circle cx="510" cy="202" r="7.7" fill="#1f8190" opacity=".86"/>
+<circle cx="624" cy="202" r="5.0" fill="#1f8190" opacity=".86"/>
+<circle cx="738" cy="202" r="7.7" fill="#1f8190" opacity=".86"/>
+<circle cx="852" cy="202" r="5.0" fill="#1f8190" opacity=".86"/>
+<text x="83" y="262" font-size="18">Group B</text><path d="M220 254H944" stroke="#edf1f6"/>
+<circle cx="396" cy="254" r="5.0" fill="#5473bf" opacity=".86"/>
+<circle cx="510" cy="254" r="9.9" fill="#5473bf" opacity=".86"/>
+<circle cx="738" cy="254" r="19.9" fill="#5473bf" opacity=".86"/>
+<circle cx="852" cy="254" r="19.9" fill="#5473bf" opacity=".86"/>
+<text x="83" y="314" font-size="18">Group C</text><path d="M220 306H944" stroke="#edf1f6"/>
+<circle cx="510" cy="306" r="5.0" fill="#8a63af" opacity=".86"/>
+<circle cx="624" cy="306" r="19.9" fill="#8a63af" opacity=".86"/>
+<circle cx="738" cy="306" r="19.9" fill="#8a63af" opacity=".86"/>
+<circle cx="852" cy="306" r="9.9" fill="#8a63af" opacity=".86"/>
+<text x="83" y="366" font-size="18">Group D</text><path d="M220 358H944" stroke="#edf1f6"/>
+<circle cx="282" cy="358" r="19.9" fill="#b86c91" opacity=".86"/>
+<circle cx="510" cy="358" r="9.9" fill="#b86c91" opacity=".86"/>
+<circle cx="624" cy="358" r="5.0" fill="#b86c91" opacity=".86"/>
+<circle cx="738" cy="358" r="12.2" fill="#b86c91" opacity=".86"/>
+<circle cx="852" cy="358" r="9.9" fill="#b86c91" opacity=".86"/>
+<text x="83" y="418" font-size="18">Group E</text><path d="M220 410H944" stroke="#edf1f6"/>
+<circle cx="396" cy="410" r="12.2" fill="#cb8051" opacity=".86"/>
+<circle cx="624" cy="410" r="7.7" fill="#cb8051" opacity=".86"/>
+<circle cx="738" cy="410" r="12.2" fill="#cb8051" opacity=".86"/>
+<circle cx="852" cy="410" r="12.2" fill="#cb8051" opacity=".86"/>
+<text x="605" y="449" font-size="15" fill="#52647b">Circle area = number of observations</text>
+<text x="57" y="521" font-size="14" letter-spacing="1.6" fill="#465973">SYNTHETIC DATA  /  NOT THE PUBLISHED FIGURE</text>
+</g></svg>
