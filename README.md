@@ -1,12 +1,13 @@
 # Figurecraft Atlas · 科研图法图谱
 
-**按问题选图，不按期刊选图。** 现收录 3 张论文原图，来自 The Lancet Planetary Health、Cell 和 Nature Communications。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
+**按问题选图，不按期刊选图。** 现收录 4 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications 和 Proceedings of the National Academy of Sciences。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
 
 | 我想展示什么 | 图型 | 案例 |
 |---|---|---|
 | 多个城市的综合指数在哪里高或低 | 分级点符号地图 | [01 · The Lancet Planetary Health](#01--欧洲城市健康设计) |
 | 大型矩阵如何同时展示全局和局部 | 注释热图＋局部详图 | [02 · Cell](#02--全局热图与局部放大) |
 | 全球格局和分组差异如何互证 | 点地图＋分组统计组合图 | [03 · Nature Communications](#03--全球城市扩张与人口增长) |
+| 地图上的空间分布与分组构成如何一起展示 | 双变量点地图＋统计插图＋桑基图 | [04 · PNAS](#04--全球城市绿化与降温趋势) |
 
 > 期刊指标以可核查的 **2024 年 JCR 快照**统一展示，不是论文发表当年的指标，也不表示当前最新值。图解是本仓库的阅读笔记，不是原作者的图注。
 
@@ -51,6 +52,20 @@
 - **图型**：地图与分组统计组合图。地图展示位置与空间分布，配图比较各组的变化量或构成。
 - **适用数据**：带位置、分组和数值的记录；如比较变化，还需要可比的起止时期和统一的统计范围。
 - **用法**：把整体空间格局与分组差异放在一起看。各面板尽量使用同一套颜色和分组，注明分母，分开呈现绝对变化与相对变化。
+
+## 04 · 全球城市绿化与降温趋势
+
+**文章**：Diminishing cooling returns of urban greening amid a warming climate  
+**期刊**：Proceedings of the National Academy of Sciences，2026 · **[JCR Q1 · IF 9.1](https://www.iit.comillas.edu/publicacion/info_revista/en/499/Proceedings_of_the_National_Academy_of_Sciences_of_the_United_States_of_America)**  
+**来源**：[论文 DOI](https://doi.org/10.1073/pnas.2616535123) · [Crossref 许可记录](https://api.crossref.org/works/10.1073/pnas.2616535123)
+
+![全球城市绿化与降温趋势：双变量点地图、统计插图与分区域桑基图](pnas-urban-greening.jpg)
+
+*Song Leng、Hongbin He、Alfredo Huete、Ekena Rangel Pinagé、Wenjie Zhang、Honghao Ding、Liding Chen、Ranhao Sun，2026，123(43)，e2616535123 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)*
+
+- **图型**：双变量点地图与统计插图组合。地图显示空间格局，小图补充分布和比例，底部用并列的桑基图比较分组构成。
+- **适用数据**：带坐标的观测记录，含两项可比较的指标、分组标签，以及可交叉汇总的类别。
+- **用法**：先看空间聚集，再用分布图比较组间差异，用桑基图看类别如何对应。多组对照应注明分母；连线宽度表示数量或比例，不代表因果。
 
 ## 继续添加
 
