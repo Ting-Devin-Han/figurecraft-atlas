@@ -19,7 +19,7 @@
 
 ![HUDI Figure 4：城市尺度分级符号地图](hudi-fig4.jpg)
 
-*Federica Montana 等，2025，Fig. 4 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)*
+*Federica Montana 等，2025，Fig. 4 · CC BY-NC-ND 4.0*
 
 - **图型**：分级符号地图。点的位置表示地点，颜色表示指标等级，大小表示规模或数量。
 - **适用数据**：带坐标的地点记录，至少有一项可分级的指标；若用点大小，还需要一项可排序或可量化的变量。
@@ -29,11 +29,11 @@
 
 **文章**：Tabula Sapiens 2.0: A comprehensive transcriptomic atlas of human cell types  
 **期刊**：Cell，2026 · **[JCR Q1 · IF 42.5](https://topj.lib.whu.edu.cn/show.asp?cat=sci&id=3074)**  
-**原图**：[Fig. 2](https://ars.els-cdn.com/content/image/1-s2.0-S0092867426009372-gr2_lrg.jpg) · [论文 DOI](https://doi.org/10.1016/j.cell.2026.08.010) · [许可记录](https://weizmann.elsevierpure.com/en/publications/tabula-sapiens-20-a-comprehensive-transcriptomic-atlas-of-human-c/)
+**原图**：[Fig. 2](https://ars.els-cdn.com/content/image/1-s2.0-S0092867426009372-gr2_lrg.jpg) · [论文 DOI](https://doi.org/10.1016/j.cell.2026.08.010)
 
 ![Cell Figure 2：全局注释热图与局部放大](cell-fig2.jpg)
 
-*The Tabula Sapiens Consortium，2026，Fig. 2 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+*The Tabula Sapiens Consortium，2026，Fig. 2 · CC BY 4.0*
 
 - **图型**：带分组注释的热图与局部放大。总图看矩阵整体结构，标框和放大图呈现重点区域。
 - **适用数据**：样本 × 变量、类别 × 指标等二维矩阵；有可解释的分组、排序或标准化依据时尤其合适。
@@ -47,7 +47,7 @@
 
 ![Nature Communications Figure 1：全球城市扩张和人口增长组合图](urbanization-fig1.png)
 
-*Liqun Sun、Ji Chen、Qinglan Li、Dian Huang，2020，Fig. 1 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+*Liqun Sun、Ji Chen、Qinglan Li、Dian Huang，2020，Fig. 1 · CC BY 4.0*
 
 - **图型**：地图与分组统计组合图。地图展示位置与空间分布，配图比较各组的变化量或构成。
 - **适用数据**：带位置、分组和数值的记录；如比较变化，还需要可比的起止时期和统一的统计范围。
@@ -57,11 +57,11 @@
 
 **文章**：Diminishing cooling returns of urban greening amid a warming climate  
 **期刊**：Proceedings of the National Academy of Sciences，2026 · **[JCR Q1 · IF 9.1](https://www.iit.comillas.edu/publicacion/info_revista/en/499/Proceedings_of_the_National_Academy_of_Sciences_of_the_United_States_of_America)**  
-**来源**：[论文 DOI](https://doi.org/10.1073/pnas.2616535123) · [Crossref 许可记录](https://api.crossref.org/works/10.1073/pnas.2616535123)
+**来源**：[论文 DOI](https://doi.org/10.1073/pnas.2616535123)
 
 ![全球城市绿化与降温趋势：双变量点地图、统计插图与分区域桑基图](pnas-urban-greening.jpg)
 
-*Song Leng、Hongbin He、Alfredo Huete、Ekena Rangel Pinagé、Wenjie Zhang、Honghao Ding、Liding Chen、Ranhao Sun，2026 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)*
+*Song Leng、Hongbin He、Alfredo Huete、Ekena Rangel Pinagé、Wenjie Zhang、Honghao Ding、Liding Chen、Ranhao Sun，2026 · CC BY-NC-ND 4.0*
 
 - **图型**：双变量点地图与统计插图组合。地图显示空间格局，小图补充分布和比例，底部用并列的桑基图比较分组构成。
 - **适用数据**：带坐标的观测记录，含两项可比较的指标、分组标签，以及可交叉汇总的类别。
