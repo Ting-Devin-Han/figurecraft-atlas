@@ -18,7 +18,7 @@
 
 ![HUDI Figure 4：城市尺度分级符号地图](hudi-fig4.jpg)
 
-*Federica Montana 等，2025，Fig. 4。按[原文许可 CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)收录，未裁剪、改色或修改图件；不是本仓库原创。*
+*Federica Montana 等，2025，Fig. 4 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)*
 
 - **图型**：分级点符号地图（graduated-symbol map）。颜色看指数分位组，圆的大小区分城市规模层级。
 - **适合的数据**：城市坐标＋一个可排序指标＋一个规模分组，尤其适合地点数量多但没有统一行政区面数据的情形。
@@ -33,7 +33,7 @@
 
 ![Cell Figure 2：全局注释热图与局部放大](cell-fig2.jpg)
 
-*The Tabula Sapiens Consortium，2026，Fig. 2；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原图未修改。*
+*The Tabula Sapiens Consortium，2026，Fig. 2 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
 
 - **图型**：带分组注释的大矩阵热图＋局部放大。总图用边缘色带标出组别，用框把感兴趣的块定位到下方详图。
 - **适合的数据**：对象×特征的高维矩阵；行或列有可解释的层级标签。例如三维城市指标综述中「论文×指标家族」，或点云基准中「模型×测试情景」。
@@ -48,7 +48,7 @@
 
 ![Nature Communications Figure 1：全球城市扩张和人口增长组合图](urbanization-fig1.png)
 
-*Liqun Sun、Ji Chen、Qinglan Li、Dian Huang，2020，Fig. 1；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原图未修改。*
+*Liqun Sun、Ji Chen、Qinglan Li、Dian Huang，2020，Fig. 1 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
 
 - **图型**：全球点地图＋分组分布统计的组合图。同一图里先看大城市扩张与人口增长的位置，再看不同经济组别的分布。
 - **适合的数据**：位置、城市基准规模、同一时期的变化量与分组；适合数百至数千个城市。
