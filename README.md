@@ -1,4 +1,4 @@
-# 科研图件 Gallery · Research Figure Gallery
+# Figurecraft Atlas · 科研图法图谱
 
 **按问题选图，不按期刊选图。** 首批 5 个案例，覆盖 Nature、Science、The Lancet Planetary Health、Cell、Nature Communications。优先收能借鉴到地理空间、城市、点云和遥感论文的做法。
 
