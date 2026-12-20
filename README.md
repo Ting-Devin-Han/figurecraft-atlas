@@ -13,7 +13,7 @@
 ## 01 · 欧洲城市健康设计
 
 **文章**：Building a Healthy Urban Design Index (HUDI): how to promote health and sustainability in European cities  
-**期刊**：The Lancet Planetary Health，2025 · **[JCR Q1 / Environmental Sciences；Public, Environmental & Occupational Health · IF 21.6（2024）](https://topj.lib.whu.edu.cn/show.asp?cat=esi&id=8302)** · [中科院医学一区、TOP](https://apps.lib.whu.edu.cn/topj/search.asp?cat=zk1&ordertype=asc&page=11&q=&xk=53)  
+**期刊**：The Lancet Planetary Health，2025 · **[JCR Q1 · IF 21.6](https://topj.lib.whu.edu.cn/show.asp?cat=esi&id=8302)**  
 **原图**：[Fig. 4](https://ars.els-cdn.com/content/image/1-s2.0-S2542519625001093-gr4_lrg.jpg) · [论文 DOI](https://doi.org/10.1016/S2542-5196(25)00109-3)
 
 ![HUDI Figure 4：城市尺度分级符号地图](hudi-fig4.jpg)
@@ -28,7 +28,7 @@
 ## 02 · 全局热图与局部放大
 
 **文章**：Tabula Sapiens 2.0: A comprehensive transcriptomic atlas of human cell types  
-**期刊**：Cell，2026 · **[JCR Q1 / Cell Biology · IF 42.5（2024）](https://topj.lib.whu.edu.cn/show.asp?cat=sci&id=3074)**  
+**期刊**：Cell，2026 · **[JCR Q1 · IF 42.5](https://topj.lib.whu.edu.cn/show.asp?cat=sci&id=3074)**  
 **原图**：[Fig. 2](https://ars.els-cdn.com/content/image/1-s2.0-S0092867426009372-gr2_lrg.jpg) · [论文 DOI](https://doi.org/10.1016/j.cell.2026.08.010) · [许可记录](https://weizmann.elsevierpure.com/en/publications/tabula-sapiens-20-a-comprehensive-transcriptomic-atlas-of-human-c/)
 
 ![Cell Figure 2：全局注释热图与局部放大](cell-fig2.jpg)
@@ -43,7 +43,7 @@
 ## 03 · 全球城市扩张与人口增长
 
 **文章**：Dramatic uneven urbanization of large cities throughout the world in recent decades  
-**期刊**：Nature Communications，2020 · **[JCR Q1](https://www.iit.comillas.edu/publicacion/info_revista/en/426/Nature_Communications) · [IF 15.7（2024）](https://www.nature.com/ncomms/ncomms/journal-information)**  
+**期刊**：Nature Communications，2020 · **[JCR Q1](https://www.iit.comillas.edu/publicacion/info_revista/en/426/Nature_Communications) · [IF 15.7](https://www.nature.com/ncomms/ncomms/journal-information)**  
 **原图**：[Fig. 1](https://www.nature.com/articles/s41467-020-19158-1/figures/1) · [论文 DOI](https://doi.org/10.1038/s41467-020-19158-1)
 
 ![Nature Communications Figure 1：全球城市扩张和人口增长组合图](urbanization-fig1.png)
