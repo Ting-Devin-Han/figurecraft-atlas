@@ -1,6 +1,6 @@
 # Figurecraft Atlas · 科研图法图谱
 
-**按问题选图，不按期刊选图。** 现收录 4 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications 和 Proceedings of the National Academy of Sciences。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
+**按问题选图，不按期刊选图。** 现收录 5 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications 、Proceedings of the National Academy of Sciences 和 Science Bulletin。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
 
 | 我想展示什么 | 图型 | 案例 |
 |---|---|---|
@@ -8,6 +8,7 @@
 | 大型矩阵如何同时展示全局和局部 | 注释热图＋局部详图 | [02 · Cell](#02--全局热图与局部放大) |
 | 全球格局和分组差异如何互证 | 点地图＋分组统计组合图 | [03 · Nature Communications](#03--全球城市扩张与人口增长) |
 | 地图上的空间分布与分组构成如何一起展示 | 双变量点地图＋统计插图＋桑基图 | [04 · PNAS](#04--全球城市绿化与降温趋势) |
+| 同时展示地区差异、指标分布和两期变化 | 分级设色地图＋气泡矩阵组合图 | [05 · Science Bulletin](#05--非洲可持续发展目标进展) |
 
 > 期刊指标以可核查的 **2024 年 JCR 快照**统一展示。
 
@@ -67,6 +68,18 @@
 - **适用数据**：带坐标的观测记录，含两项可比较的指标、分组标签，以及可交叉汇总的类别。
 - **用法**：用地图找集中区，用分布图比较组间差异，用桑基图看类别对应关系。
 
+## 05 · 非洲可持续发展目标进展
+
+**文章**：Identifying priorities for advancing SDGs in Africa  
+**期刊**：Science Bulletin，2026 · **[JCR Q1 · IF 21.1](https://kniznica.umb.sk/app/cmsFile.php?ID=22001&disposition=i)**  
+**原图**：[Fig. 1](https://ars.els-cdn.com/content/image/1-s2.0-S2095927326012132-gr1_lrg.jpg) · [论文 DOI](https://doi.org/10.1016/j.scib.2026.10.002)
+
+*Yurui Li 等，2026，Fig. 1*
+
+- **图型**：分级设色地图、配对散点、镜像箱线图、雷达图和气泡矩阵组合。
+- **适用数据**：地区 × 指标 × 时期数据，包含统一口径的分数及变化量。
+- **用法**：用同一色标比较两期地图，用箱线图对比分布，用气泡矩阵定位变化突出的地区与指标。
+
 ## 继续添加
 
-新条目请复制 [收录模板](ENTRY-TEMPLATE.md)。编号按 DOI＋图号去重，一篇论文可以收多个有不同用途的图。原图再分发只在核验对应图件许可后进行；未明确授权的只链接原图并用原创示意标注，第三方图片权利不因进入本仓库而改变。
+新条目请复制 [收录模板](ENTRY-TEMPLATE.md)。编号按 DOI＋图号去重，一篇论文可以收多个有不同用途的图。原图再分发只在核验对应图件许可后进行；未明确授权的只链接原图，第三方图片权利不因进入本仓库而改变。
