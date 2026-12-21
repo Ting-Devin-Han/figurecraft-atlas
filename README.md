@@ -74,6 +74,8 @@
 **期刊**：Science Bulletin，2026 · **[JCR Q1 · IF 21.1](https://kniznica.umb.sk/app/cmsFile.php?ID=22001&disposition=i)**  
 **原图**：[Fig. 1](https://ars.els-cdn.com/content/image/1-s2.0-S2095927326012132-gr1_lrg.jpg) · [论文 DOI](https://doi.org/10.1016/j.scib.2026.10.002)
 
+![非洲可持续发展目标进展：分级设色地图、镜像箱线图、雷达图和气泡矩阵](africa-sdgs-fig1.jpg)
+
 *Yurui Li 等，2026，Fig. 1*
 
 - **图型**：分级设色地图、配对散点、镜像箱线图、雷达图和气泡矩阵组合。
