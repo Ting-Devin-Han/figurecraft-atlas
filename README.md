@@ -1,6 +1,6 @@
 # Figurecraft Atlas · 科研图法图谱
 
-**按问题选图，不按期刊选图。** 现收录 6 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications 、Proceedings of the National Academy of Sciences 和 Science Bulletin。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
+**按问题选图，不按期刊选图。** 现收录 7 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin 和 Computers, Environment and Urban Systems。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
 
 | 我想展示什么 | 图型 | 案例 |
 |---|---|---|
@@ -9,8 +9,8 @@
 | 全球格局和分组差异如何互证 | 点地图＋分组统计组合图 | [03 · Nature Communications](#03--全球城市扩张与人口增长) |
 | 地图上的空间分布与分组构成如何一起展示 | 双变量点地图＋统计插图＋桑基图 | [04 · PNAS](#04--全球城市绿化与降温趋势) |
 | 同时展示地区差异、指标分布和两期变化 | 分级设色地图＋气泡矩阵组合图 | [05 · Science Bulletin](#05--非洲可持续发展目标进展) |
-
 | 两项变化在空间上如何同时分布 | 双变量点地图＋分布和构成小图 | [06 · Nature Communications](#06--全球潮汐湿地与海平面变化) |
+| 同时比较各地区和各时期的变化类型 | 区位索引图＋分面地图 | [07 · Computers, Environment and Urban Systems](#07--万隆城市扩张的时空对照) |
 
 > 期刊指标以可核查的 **2024 年 JCR 快照**统一展示。
 
@@ -97,6 +97,20 @@
 - **图型**：双变量点地图，配纬度剖面、密度曲线和半圆比例图。点的颜色表示两项变化的组合，大小表示面积。
 - **适用数据**：带坐标的观测记录，含两项可分类的指标、一项规模变量和分组标签。
 - **用法**：先用地图找两项变化在哪些地方同时出现，再用密度曲线和比例图比较各组的分布与构成。
+
+## 07 · 万隆城市扩张的时空对照
+
+**文章**：Uncovering merging and joining as urban expansion processes  
+**期刊**：Computers, Environment and Urban Systems，2026 · **JCR Q1 · IF 8.3**  
+**原图**：[Fig. 6](https://ars.els-cdn.com/content/image/1-s2.0-S0198971526000256-gr6_lrg.jpg) · [论文 DOI](https://doi.org/10.1016/j.compenvurbsys.2026.102423)
+
+![万隆三个地区、三个时期的城市扩张分面地图，含区位索引和统一图例](bandung-expansion-fig6.jpg)
+
+*Nursakti Adhi Pratomoatmojo、Eric Koomen、Henri L.F. de Groot，2026 · Fig. 6 · CC BY 4.0*
+
+- **图型**：带区位索引的分面地图。每行是一个地区，每列是一个时期，所有小图共用图例。
+- **适用数据**：多个地区、多个时期的分类变化数据，需要各时期使用一致的分类口径。
+- **用法**：沿行比较同一地区的变化，沿列比较同一时期不同地区的差异。
 
 ## 继续添加
 
