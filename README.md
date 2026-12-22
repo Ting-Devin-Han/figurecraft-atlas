@@ -1,6 +1,6 @@
 # Figurecraft Atlas · 科研图法图谱
 
-**按问题选图，不按期刊选图。** 现收录 7 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin 和 Computers, Environment and Urban Systems。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
+**按问题选图，不按期刊选图。** 现收录 9 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin 和 Computers, Environment and Urban Systems。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
 
 | 我想展示什么 | 图型 | 案例 |
 |---|---|---|
@@ -11,6 +11,9 @@
 | 同时展示地区差异、指标分布和两期变化 | 分级设色地图＋气泡矩阵组合图 | [05 · Science Bulletin](#05--非洲可持续发展目标进展) |
 | 两项变化在空间上如何同时分布 | 双变量点地图＋分布和构成小图 | [06 · Nature Communications](#06--全球潮汐湿地与海平面变化) |
 | 同时比较各地区和各时期的变化类型 | 区位索引图＋分面地图 | [07 · Computers, Environment and Urban Systems](#07--万隆城市扩张的时空对照) |
+
+| 比较多级来源与分组强度 | 多级桑基图＋柱状图 | [08 · Nature Communications](#08--建筑碳排放的来源构成) |
+| 同时比较多对象、多情景下的构成变化 | 分面堆叠面积图 | [09 · Nature Communications](#09--多情景减排路径对比) |
 
 > 期刊指标以可核查的 **2024 年 JCR 快照**统一展示。
 
@@ -111,6 +114,34 @@
 - **图型**：带区位索引的分面地图。每行是一个地区，每列是一个时期，所有小图共用图例。
 - **适用数据**：多个地区、多个时期的分类变化数据，需要各时期使用一致的分类口径。
 - **用法**：沿行比较同一地区的变化，沿列比较同一时期不同地区的差异。
+
+## 08 · 建筑碳排放的来源构成
+
+**文章**：A building-scale modeling framework for urban net-zero transitions in Nanjing  
+**期刊**：Nature Communications，2025 · **JCR Q1 · IF 15.7**  
+**原图**：[Fig. 2](https://www.nature.com/articles/s41467-025-64016-7/figures/2) · [论文 DOI](https://doi.org/10.1038/s41467-025-64016-7)
+
+![三个地区的多级桑基图与分组柱状图](nanjing-netzero-fig2.png)
+
+*Yuxin Chen、Zhenyu Wang、Quan Wen、Jing Meng、Jingwen Huo、Shuping Li、Li Zhou、Peipei Chen、Diling Liang、Jun Bi、Dabo Guan，2025 · Fig. 2 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+
+- **图型**：多级桑基图与分组柱状图。流带的宽度表示数量，依次拆分总量、类别及细分来源。
+- **适用数据**：具有层级归属和数量的汇总数据，另可配合不同组的强度或比率指标。
+- **用法**：比较构成、追踪主要来源，并用柱状图对比各组的标准化指标。
+
+## 09 · 多情景减排路径对比
+
+**文章**：A building-scale modeling framework for urban net-zero transitions in Nanjing  
+**期刊**：Nature Communications，2025 · **JCR Q1 · IF 15.7**  
+**原图**：[Fig. 4](https://www.nature.com/articles/s41467-025-64016-7/figures/4) · [论文 DOI](https://doi.org/10.1038/s41467-025-64016-7)
+
+![三行三列分面堆叠面积图，使用统一分类图例](nanjing-netzero-fig4.png)
+
+*Yuxin Chen、Zhenyu Wang、Quan Wen、Jing Meng、Jingwen Huo、Shuping Li、Li Zhou、Peipei Chen、Diling Liang、Jun Bi、Dabo Guan，2025 · Fig. 4 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+
+- **图型**：分面堆叠面积图。每行对应一个对象、每列对应一种情景，色带显示各类别随时间的数量变化。
+- **适用数据**：具有统一分类的对象 × 情景 × 时期 × 数值数据，各分量可加总。
+- **用法**：比较总量走势、构成演变及不同情景的变化路径。
 
 ## 继续添加
 
