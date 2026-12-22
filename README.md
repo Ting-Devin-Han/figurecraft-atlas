@@ -1,6 +1,6 @@
 # Figurecraft Atlas · 科研图法图谱
 
-**按问题选图，不按期刊选图。** 现收录 16 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin、Computers, Environment and Urban Systems、npj Sustainable Mobility and Transport、Joule 和 Environmental Science & Technology。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
+**按问题选图，不按期刊选图。** 现收录 17 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin、Computers, Environment and Urban Systems、npj Sustainable Mobility and Transport、Joule、Environmental Science & Technology 和 Sustainable Cities and Society。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
 
 | 我想展示什么 | 图型 | 案例 |
 |---|---|---|
@@ -24,6 +24,8 @@
 | 比较不同情景的网络格局和变化路径 | 比例符号网络地图＋多系列折线图 | [15 · Joule](#15--多情景网络分布与指标变化) |
 
 | 比较总量、构成和多期类别流向 | 双轴柱线图＋百分比堆叠条形图＋分期桑基图 | [16 · Environmental Science & Technology](#16--全球贸易流向与地区构成) |
+
+| 同时展示变量重要性和两两交互作用 | 变量重要性–交互作用网络图 | [17 · Sustainable Cities and Society](#17--变量重要性与交互作用网络) |
 
 > 期刊指标以可核查的 **2024 年 JCR 快照**统一展示。
 
@@ -250,6 +252,20 @@
 - **图型**：双轴柱线图、百分比堆叠条形图与分期桑基图。柱线图显示总量和比例趋势，条形图显示构成，流带宽度表示类别间的流量。
 - **适用数据**：按时期和类别统计的数量及比例，以及具有起点、终点和流量的多期关系数据。
 - **用法**：依次展示总量变化、各类构成和流向，对比不同时期的关系网络。
+
+## 17 · 变量重要性与交互作用网络
+
+**文章**：Quantifying the nonlinear interactions between low-carbon development and urban resilience for urban renewal: An LV–ML–Vivid analysis  
+**期刊**：Sustainable Cities and Society，2026 · **[JCR Q1 · IF 12.0](https://www.iit.comillas.edu/publicacion/info_revista/en/721/Sustainable_Cities_and_Society)**  
+**原图**：[Fig. 9](https://ars.els-cdn.com/content/image/1-s2.0-S221067072600942X-gr9_lrg.jpg) · [论文 DOI](https://doi.org/10.1016/j.scs.2026.108067) · [viviNetwork 绘图文档](https://alaninglis.github.io/vivid/reference/viviNetwork.html)
+
+![左为全变量重要性与交互网络，右为筛选聚类后的变量网络](vivid-fig9.jpg)
+
+*Aoxiang Zhang、Ruyin Long、Hong Chen、Meifen Wu，2026，Fig. 9*
+
+- **图型**：变量重要性–交互作用网络图。节点大小和绿色深浅对应变量重要性，连线粗细和紫色深浅对应交互强度，分组轮廓显示筛选后的变量簇。
+- **适用数据**：每个变量的标量重要性及两两交互强度矩阵，可来自回归、分类或其他可解释预测模型。
+- **用法**：同时识别高重要性变量、强交互变量对，以及筛选分组后的整体网络结构。
 
 ## 继续添加
 
