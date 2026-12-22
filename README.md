@@ -1,6 +1,6 @@
 # Figurecraft Atlas · 科研图法图谱
 
-**按问题选图，不按期刊选图。** 现收录 9 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin 和 Computers, Environment and Urban Systems。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
+**按问题选图，不按期刊选图。** 现收录 12 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin 和 Computers, Environment and Urban Systems。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
 
 | 我想展示什么 | 图型 | 案例 |
 |---|---|---|
@@ -14,6 +14,10 @@
 
 | 比较多级来源与分组强度 | 多级桑基图＋柱状图 | [08 · Nature Communications](#08--建筑碳排放的来源构成) |
 | 同时比较多对象、多情景下的构成变化 | 分面堆叠面积图 | [09 · Nature Communications](#09--多情景减排路径对比) |
+
+| 同时展示时序趋势、构成和空间变化 | 时间序列＋构成面积图＋分级设色地图 | [10 · PNAS](#10--疾病的时空分布与年龄结构) |
+| 对照分组预测与模型拟合 | 预测区间图＋拟合散点图 | [11 · PNAS](#11--分组模型拟合与预测对比) |
+| 比较组成与预测误差随时间变化 | 折线＋堆叠柱＋箱线组合图 | [12 · PNAS](#12--年龄分布与模型误差的时序对照) |
 
 > 期刊指标以可核查的 **2024 年 JCR 快照**统一展示。
 
@@ -141,7 +145,49 @@
 
 - **图型**：分面堆叠面积图。每行对应一个对象、每列对应一种情景，色带显示各类别随时间的数量变化。
 - **适用数据**：具有统一分类的对象 × 情景 × 时期 × 数值数据，各分量可加总。
-- **用法**：比较总量走势、构成演变及不同情景的变化路径。
+- **用法**：根据各子图纵轴刻度比较总量，观察构成及不同情景的变化路径。
+
+## 10 · 疾病的时空分布与年龄结构
+
+**文章**：Disentangling the causes of mumps reemergence in the United States  
+**期刊**：Proceedings of the National Academy of Sciences，2023 · **JCR Q1 · IF 9.1**  
+**原图**：[Fig. 1](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/518c/9934068/95d1f209768c/pnas.2207595120fig01.jpg) · [论文 DOI](https://doi.org/10.1073/pnas.2207595120)
+
+![时间序列、百分比堆叠面积图与两期分级设色地图](mumps-fig1.jpg)
+
+*Deven V. Gokhale、Tobias S. Brett、Biao He、Aaron A. King、Pejman Rohani，2023 · Fig. 1 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)*
+
+- **图型**：时间序列、百分比堆叠面积图和分级设色地图组合。折线与面积图表示趋势和构成，地图展示区域分布。
+- **适用数据**：地区 × 时期 × 类别数据，包含可比的总量、构成和区域指标。
+- **用法**：先识别时间上的变化阶段，再对照类别构成与空间格局。
+
+## 11 · 分组模型拟合与预测对比
+
+**文章**：Disentangling the causes of mumps reemergence in the United States  
+**期刊**：Proceedings of the National Academy of Sciences，2023 · **JCR Q1 · IF 9.1**  
+**原图**：[Fig. 2](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/518c/9934068/318b53ecac29/pnas.2207595120fig02.jpg) · [论文 DOI](https://doi.org/10.1073/pnas.2207595120)
+
+![分面时间序列预测带与观测—模拟散点回归图](mumps-fig2.jpg)
+
+*Deven V. Gokhale、Tobias S. Brett、Biao He、Aaron A. King、Pejman Rohani，2023 · Fig. 2 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)*
+
+- **图型**：分面预测区间图与观测—模拟散点图。左侧展示观测值、预测曲线及区间，右侧对照拟合结果并标注 R²。
+- **适用数据**：按组划分的时间序列、观测值、预测值及预测区间，需要区分拟合期与测试期。
+- **用法**：同时比较时间趋势、预测不确定性和各组的拟合表现。
+
+## 12 · 年龄分布与模型误差的时序对照
+
+**文章**：Disentangling the causes of mumps reemergence in the United States  
+**期刊**：Proceedings of the National Academy of Sciences，2023 · **JCR Q1 · IF 9.1**  
+**原图**：[Fig. 3](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/518c/9934068/17d15a0537ba/pnas.2207595120fig03.jpg) · [论文 DOI](https://doi.org/10.1073/pnas.2207595120)
+
+![均值趋势、百分比构成柱图及随时间分布的误差箱线图](mumps-fig3.jpg)
+
+*Deven V. Gokhale、Tobias S. Brett、Biao He、Aaron A. King、Pejman Rohani，2023 · Fig. 3 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)*
+
+- **图型**：折线图、百分比堆叠柱图与箱线图组合。均值曲线展示总体趋势，柱图展示组成，箱线图展示分布差异或误差。
+- **适用数据**：时间 × 类别的构成比例，实测及预测值，以及重复模拟或抽样得到的误差指标。
+- **用法**：对照总体趋势、类别比例与误差随时间的变化，找出预测表现不同的时期。
 
 ## 继续添加
 
