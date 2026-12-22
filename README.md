@@ -1,6 +1,6 @@
 # Figurecraft Atlas · 科研图法图谱
 
-**按问题选图，不按期刊选图。** 现收录 15 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin、Computers, Environment and Urban Systems、npj Sustainable Mobility and Transport 和 Joule。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
+**按问题选图，不按期刊选图。** 现收录 16 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin、Computers, Environment and Urban Systems、npj Sustainable Mobility and Transport、Joule 和 Environmental Science & Technology。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
 
 | 我想展示什么 | 图型 | 案例 |
 |---|---|---|
@@ -22,6 +22,8 @@
 | 对照观测与预测，并定位误差 | 拟合散点图＋空间残差地图 | [13 · npj Sustainable Mobility and Transport](#13--跨区域模型拟合与空间残差) |
 | 比较空间结构与分组变量分布 | 分面地图＋叠加密度直方图 | [14 · npj Sustainable Mobility and Transport](#14--出行需求的空间结构与变量分布) |
 | 比较不同情景的网络格局和变化路径 | 比例符号网络地图＋多系列折线图 | [15 · Joule](#15--多情景网络分布与指标变化) |
+
+| 比较总量、构成和多期类别流向 | 双轴柱线图＋百分比堆叠条形图＋分期桑基图 | [16 · Environmental Science & Technology](#16--全球贸易流向与地区构成) |
 
 > 期刊指标以可核查的 **2024 年 JCR 快照**统一展示。
 
@@ -235,9 +237,19 @@
 - **适用数据**：含位置、网络连接、类别和数量的数据，以及多个时期或情景下的数值序列。
 - **用法**：并排比较各时期、情景的空间分布，再用统一图例的曲线比较各类别的变化路径。
 
-## 待收录
+## 16 · 全球贸易流向与地区构成
 
-- [The North–South Divide in Drivers of Renewable Energy Embodied in Global Trade](https://doi.org/10.1021/acs.est.6c04388)，Environmental Science & Technology，2026，Fig. 1；待核实可公开转载的图件版本。
+**文章**：The North–South Divide in Drivers of Renewable Energy Embodied in Global Trade  
+**期刊**：Environmental Science & Technology，2026 · **[JCR Q1 · IF 11.3](https://www.iit.comillas.edu/publicacion/info_revista/en/366/Environmental_Science_%26_Technology)**  
+**来源**：[论文 DOI](https://doi.org/10.1021/acs.est.6c04388)
+
+![双轴柱线图、百分比堆叠条形图与四期桑基图](renewable-trade-fig1.jpg)
+
+*Yan Cheng、Yu Yang，2026，Fig. 1 · © 2026 American Chemical Society*
+
+- **图型**：双轴柱线图、百分比堆叠条形图与分期桑基图。柱线图显示总量和比例趋势，条形图显示构成，流带宽度表示类别间的流量。
+- **适用数据**：按时期和类别统计的数量及比例，以及具有起点、终点和流量的多期关系数据。
+- **用法**：依次展示总量变化、各类构成和流向，对比不同时期的关系网络。
 
 ## 继续添加
 
