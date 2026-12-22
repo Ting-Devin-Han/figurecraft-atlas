@@ -48,11 +48,27 @@ filter();
 const likeAPI="https://oqcecjvpfiuiucohquoc.supabase.co/functions/v1/atlas-likes", likeKey="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9xY2VjanZwZml1aXVjb2hxdW9jIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc3Nzc2MTcsImV4cCI6MjExMzM1MzYxN30.oXhtqBMn-2tROAX9uobX3iEci_9YNaRZLtCjAkP4FJ0";
 const likeStatus=document.querySelector('#like-status'), likeState=new Map();
 let visitor=null, likeBusy=false, lastLikeRead=0;
-try {
- const k='figurecraft-likes-browser-v1', saved=localStorage.getItem(k);
- visitor=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(saved||'')?saved:crypto.randomUUID();
- localStorage.setItem(k,visitor);
-} catch {visitor=null;}
+// Local storage is optional: private and embedded browsers can still vote.
+const visitorKey='figurecraft-likes-browser-v1';
+const visitorPattern=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+for(const name of ['localStorage','sessionStorage']){
+ try {
+  const saved=window[name].getItem(visitorKey);
+  if(visitorPattern.test(saved||'')){visitor=saved;break;}
+ } catch {}
+}
+if(!visitor){
+ try {
+  const bytes=crypto.getRandomValues(new Uint8Array(16));
+  bytes[6]=(bytes[6]&15)|64;
+  bytes[8]=(bytes[8]&63)|128;
+  const hex=Array.from(bytes,n=>n.toString(16).padStart(2,'0')).join('');
+  visitor=hex.replace(/^(........)(....)(....)(....)(............)$/,'$1-$2-$3-$4-$5');
+ } catch {}
+}
+if(visitor)for(const name of ['localStorage','sessionStorage']){
+ try {window[name].setItem(visitorKey,visitor);break;}catch {}
+}
 function paintLikes(unavailable=false){
  for(const c of cards){
   const b=c.querySelector('.like'), v=likeState.get(c.id), title=c.querySelector('.name').textContent;
@@ -72,7 +88,7 @@ async function exchangeLikes(figure=null){
  likeBusy=true;paintLikes();
  const ctl=new AbortController(), timeout=setTimeout(()=>ctl.abort(),8500);
  try {
-  const response=await fetch(likeAPI,{method:'POST',headers:{'Content-Type':'application/json',apikey:likeKey,Authorization:'Bearer '+likeKey},signal:ctl.signal,body:JSON.stringify(figure?{visitor,figure,liked:!old.liked}:{visitor})});
+  const response=await fetch(likeAPI,{method:'POST',credentials:'omit',headers:{'Content-Type':'application/json',apikey:likeKey,Authorization:'Bearer '+likeKey},signal:ctl.signal,body:JSON.stringify(figure?{visitor,figure,liked:!old.liked}:{visitor})});
   if(!response.ok)throw Error('unavailable');
   const {figures}=await response.json();
   if(!Array.isArray(figures))throw Error('invalid');
@@ -86,9 +102,11 @@ async function exchangeLikes(figure=null){
  } finally {clearTimeout(timeout);likeBusy=false;paintLikes(!likeState.size);}
 }
 cards.forEach(c=>c.querySelector('.like').addEventListener('click',()=>exchangeLikes(c.id)));
-function refreshLikes(){if(document.visibilityState==='visible'&&Date.now()-lastLikeRead>30000)exchangeLikes();}
+function refreshLikes(){if(document.visibilityState==='visible'&&Date.now()-lastLikeRead>=3000)exchangeLikes();}
 document.addEventListener('visibilitychange',refreshLikes);
 window.addEventListener('pageshow',refreshLikes);
 window.addEventListener('online',refreshLikes);
+window.addEventListener('focus',refreshLikes);
+setInterval(refreshLikes,20000);
 exchangeLikes();
 </script></body></html>
