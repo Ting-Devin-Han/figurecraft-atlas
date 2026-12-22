@@ -1,6 +1,6 @@
 # Figurecraft Atlas · 科研图法图谱
 
-**按问题选图，不按期刊选图。** 现收录 12 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin 和 Computers, Environment and Urban Systems。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
+**按问题选图，不按期刊选图。** 现收录 15 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin、Computers, Environment and Urban Systems、npj Sustainable Mobility and Transport 和 Joule。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
 
 | 我想展示什么 | 图型 | 案例 |
 |---|---|---|
@@ -18,6 +18,10 @@
 | 同时展示时序趋势、构成和空间变化 | 时间序列＋构成面积图＋分级设色地图 | [10 · PNAS](#10--疾病的时空分布与年龄结构) |
 | 对照分组预测与模型拟合 | 预测区间图＋拟合散点图 | [11 · PNAS](#11--分组模型拟合与预测对比) |
 | 比较组成与预测误差随时间变化 | 折线＋堆叠柱＋箱线组合图 | [12 · PNAS](#12--年龄分布与模型误差的时序对照) |
+
+| 对照观测与预测，并定位误差 | 拟合散点图＋空间残差地图 | [13 · npj Sustainable Mobility and Transport](#13--跨区域模型拟合与空间残差) |
+| 比较空间结构与分组变量分布 | 分面地图＋叠加密度直方图 | [14 · npj Sustainable Mobility and Transport](#14--出行需求的空间结构与变量分布) |
+| 比较不同情景的网络格局和变化路径 | 比例符号网络地图＋多系列折线图 | [15 · Joule](#15--多情景网络分布与指标变化) |
 
 > 期刊指标以可核查的 **2024 年 JCR 快照**统一展示。
 
@@ -188,6 +192,52 @@
 - **图型**：折线图、百分比堆叠柱图与箱线图组合。均值曲线展示总体趋势，柱图展示组成，箱线图展示分布差异或误差。
 - **适用数据**：时间 × 类别的构成比例，实测及预测值，以及重复模拟或抽样得到的误差指标。
 - **用法**：对照总体趋势、类别比例与误差随时间的变化，找出预测表现不同的时期。
+
+## 13 · 跨区域模型拟合与空间残差
+
+**文章**：Hierarchical organization of pedestrian mobility persists across cities  
+**期刊**：npj Sustainable Mobility and Transport，2026 · **JCR/IF 暂无**  
+**原图**：[Fig. 2](https://www.nature.com/articles/s44333-026-00134-z/figures/2) · [论文 DOI](https://doi.org/10.1038/s44333-026-00134-z)
+
+![五组观测与预测散点图及对应的空间残差地图](stepnet-fig2.png)
+
+*Fatemeh Nourmohammadi、Taha Rashidi、Meead Saberi，2026 · Fig. 2 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+
+- **图型**：分面拟合散点图与空间残差地图。上排对照观测值和预测值，下排用发散色带标示误差方向和大小。
+- **适用数据**：含观测值、预测值和地理坐标的数据，具有组别、区域或时间标签。
+- **用法**：比较各组的拟合效果与误差空间分布，识别高估或低估的集中区域。
+
+## 14 · 出行需求的空间结构与变量分布
+
+**文章**：Hierarchical organization of pedestrian mobility persists across cities  
+**期刊**：npj Sustainable Mobility and Transport，2026 · **JCR/IF 暂无**  
+**原图**：[Fig. 3](https://www.nature.com/articles/s44333-026-00134-z/figures/3) · [论文 DOI](https://doi.org/10.1038/s44333-026-00134-z)
+
+![并列的分级设色地图与多组密度直方图](stepnet-fig3.png)
+
+*Fatemeh Nourmohammadi、Taha Rashidi、Meead Saberi，2026 · Fig. 3 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+
+- **图型**：分面地图、流程箭头与叠加密度直方图组合。地图展示空间分布，直方图比较不同组的连续变量分布。
+- **适用数据**：地区级数值、空间关联关系及按组划分的连续变量。
+- **用法**：将不同区域的空间格局与输入变量分布并列展示，对照同类变量的差异。
+
+## 15 · 多情景网络分布与指标变化
+
+**文章**：Cascading failures and system splits in decarbonized European power systems  
+**期刊**：Joule，2027（2026 年在线） · **JCR Q1 · IF 35.4**  
+**原图**：[Fig. 1](https://ars.els-cdn.com/content/image/1-s2.0-S2542435126004265-gr1_lrg.jpg) · [论文 DOI](https://doi.org/10.1016/j.joule.2026.102742)
+
+![多情景比例符号网络地图和多系列折线图](joule-grid-fig1.jpg)
+
+*Maurizio Titz、Franz Kaiser、Johannes Kruse、Philipp C. Böttcher、Jan Lange、Martha Frysztacki、Dominic Hewes、Michael Orlishausen、Mark Thiele、Tom Brown、Dirk Witthaut，2027（2026 年在线） · Fig. 1 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
+
+- **图型**：分面网络地图、比例符号图与多系列折线图。点的大小和颜色表示规模及类别，折线呈现指标随情景参数的变化。
+- **适用数据**：含位置、网络连接、类别和数量的数据，以及多个时期或情景下的数值序列。
+- **用法**：并排比较各时期、情景的空间分布，再用统一图例的曲线比较各类别的变化路径。
+
+## 待收录
+
+- [The North–South Divide in Drivers of Renewable Energy Embodied in Global Trade](https://doi.org/10.1021/acs.est.6c04388)，Environmental Science & Technology，2026，Fig. 1；待核实可公开转载的图件版本。
 
 ## 继续添加
 
