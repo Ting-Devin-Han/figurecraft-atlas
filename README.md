@@ -1,6 +1,6 @@
 # Figurecraft Atlas · 科研图法图谱
 
-**按问题选图，不按期刊选图。** 现收录 17 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin、Computers, Environment and Urban Systems、npj Sustainable Mobility and Transport、Joule、Environmental Science & Technology 和 Sustainable Cities and Society。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
+**按问题选图，不按期刊选图。** 现收录 19 张论文图件，来自 The Lancet Planetary Health、Cell、Nature Communications、Proceedings of the National Academy of Sciences、Science Bulletin、Computers, Environment and Urban Systems、npj Sustainable Mobility and Transport、Joule、Environmental Science & Technology 和 Sustainable Cities and Society。这是面向各学科科研读者的公益图件参考，按图型、数据和分析任务收录。
 
 | 我想展示什么 | 图型 | 案例 |
 |---|---|---|
@@ -28,6 +28,9 @@
 | 同时展示变量重要性和两两交互作用 | 变量重要性–交互作用网络图 | [17 · Sustainable Cities and Society](#17--变量重要性与交互作用网络) |
 
 > 期刊指标以可核查的 **2024 年 JCR 快照**统一展示。
+| 全球温度变异的时空分布 | 分面地图、时序热图、纬度剖面与变量关联散点图 | [18 · Nature Communications](#18--全球温度变异的时空分布) |
+| 变量重要性与非线性响应 | SHAP重要性排序、多变量依赖散点与样条回归曲线 | [19 · Nature Communications](#19--变量重要性与非线性响应) |
+
 
 ## 01 · 欧洲城市健康设计
 
@@ -266,6 +269,34 @@
 - **图型**：变量重要性–交互作用网络图。节点大小和绿色深浅对应变量重要性，连线粗细和紫色深浅对应交互强度，分组轮廓显示筛选后的变量簇。
 - **适用数据**：每个变量的标量重要性及两两交互强度矩阵，可来自回归、分类或其他可解释预测模型。
 - **用法**：同时识别高重要性变量、强交互变量对，以及筛选分组后的整体网络结构。
+
+## 18 · 全球温度变异的时空分布
+
+**文章**：Urbanization processes widen global divergence in extreme temperature variability  
+**期刊**：Nature Communications，2026 · **JCR Q1 · IF 15.7**  
+**原图**：[Fig. 1](https://www.nature.com/articles/s41467-026-75457-z/figures/1) · [论文 DOI](https://doi.org/10.1038/s41467-026-75457-z)
+
+![分面地图、时序热图、纬度剖面与变量关联散点图](qiao-fig1.webp)
+
+*Renlu Qiao、Fangzheng Li、Tao Wu 等，2026，Fig. 1 · CC BY 4.0（https://creativecommons.org/licenses/by/4.0/） · 出版方 WebP 图件*
+
+- **图型**：分面地图与时序热图组合，辅以纬度剖面、分组散点图、置换分布和拟合散点图。
+- **适用数据**：带坐标、时间、分组与多个连续指标的数据；空间关联检验还需空间权重。
+- **用法**：从空间分布、时间变化和分组差异逐层比较，结合置换检验及拟合图展示指标关系。
+
+## 19 · 变量重要性与非线性响应
+
+**文章**：Urbanization processes widen global divergence in extreme temperature variability  
+**期刊**：Nature Communications，2026 · **JCR Q1 · IF 15.7**  
+**原图**：[Fig. 2](https://www.nature.com/articles/s41467-026-75457-z/figures/2) · [论文 DOI](https://doi.org/10.1038/s41467-026-75457-z)
+
+![SHAP重要性排序、多变量依赖散点与样条回归曲线](qiao-fig2.webp)
+
+*Renlu Qiao、Fangzheng Li、Tao Wu 等，2026，Fig. 2 · CC BY 4.0（https://creativecommons.org/licenses/by/4.0/） · 出版方 WebP 图件*
+
+- **图型**：SHAP 重要性排序与分面依赖图。各子图叠加散点、限制性立方样条拟合曲线及置信区间，底部直方图辅助读数。
+- **适用数据**：具有多个特征与模型解释值的数据，可结合连续特征的分布、模型响应及不同预测目标。
+- **用法**：先识别重要变量，再对照不同指标的非线性响应、变化方向及数据密集区。
 
 ## 继续添加
 
